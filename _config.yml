@@ -1,0 +1,4 @@
+include:
+  - .well-known
+  - .well-known/acme-challenge/GuO7yJ03j1p2jewOiRwbG7MuxTbb9sPOl4l_f8TUCZE
+  - .well-known/acme-challenge/glULAUvpo-bnGE9bKiuGz9G0YPy_k84UEY4S_J_E9xo
